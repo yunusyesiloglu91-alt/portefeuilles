@@ -25,7 +25,7 @@
      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH",
      "t": 1795641843832,
      "entry": 0.012440454752755205,
-     "last": 0.011213752071242613,
+     "last": 0.01121589022669414,
      "peak": 0.012440454752755205,
      "qty": 759.5584265260942,
      "cost": 9.54469922956749
@@ -36,7 +36,7 @@
      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
      "t": 1795668544363,
      "entry": 0.019380173554952453,
-     "last": 0.015601107658276265,
+     "last": 0.01550969983175005,
      "peak": 0.019380173554952453,
      "qty": 479.45201488716083,
      "cost": 9.385720464429115
@@ -51959,61 +51959,68 @@
    39.67,
    30.74,
    23.55
+  ],
+  [
+   1796035144379,
+   93.93,
+   39.67,
+   30.75,
+   23.51
   ]
  ],
  "watch": [
   {
-   "name": "ZEC",
-   "score": 67,
-   "mcap": 82794306.3231751,
-   "ageDays": 213.4020597685185,
-   "ok": false,
-   "why": "ni site ni réseaux sociaux"
-  },
-  {
-   "name": "CATE",
+   "name": "ANSEM",
    "score": 65,
-   "mcap": 16825075.7600878,
-   "ageDays": 126.71621486111111,
+   "mcap": 17036721.465852,
+   "ageDays": 166.56477290509258,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "BIRB",
-   "score": 62,
-   "mcap": 15575576.8836,
-   "ageDays": 213.4055551388889,
+   "name": "CATE",
+   "score": 65,
+   "mcap": 17027081.4435824,
+   "ageDays": 126.7544141087963,
    "ok": false,
-   "why": "bien plus de vendeurs que d’acheteurs"
+   "why": "pas à un nouveau record"
   },
   {
-   "name": "swarms",
-   "score": 60,
-   "mcap": 8401602.44746243,
-   "ageDays": 710.2058792129629,
-   "ok": false,
-   "why": "rotation élevée (29 %/j)"
-  },
-  {
-   "name": "HYPE",
-   "score": 59,
-   "mcap": 54518107.141478,
-   "ageDays": 213.40557828703703,
+   "name": "ZEC",
+   "score": 64,
+   "mcap": 84444156.4629388,
+   "ageDays": 205.3358029976852,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "SPCX",
-   "score": 55,
-   "mcap": 14300640.3768569,
-   "ageDays": 170.74087921296297,
+   "name": "BIRB",
+   "score": 62,
+   "mcap": 15729909.0063,
+   "ageDays": 213.44375438657408,
    "ok": false,
-   "why": "rotation élevée (23 %/j)"
+   "why": "bien plus de vendeurs que d’acheteurs"
+  },
+  {
+   "name": "HYPE",
+   "score": 59,
+   "mcap": 54371152.2230186,
+   "ageDays": 213.44377753472222,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "FIGHT",
+   "score": 54,
+   "mcap": 30171070.1395,
+   "ageDays": 312.13126596064814,
+   "ok": false,
+   "why": "déjà +150 % sur 7 j"
   }
  ],
  "notes": [],
- "lastScan": 1796031843964,
- "lastRun": 1796034844524,
+ "lastScan": 1796035144379,
+ "lastRun": 1796035144379,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -81735,55 +81742,59 @@
    [
     1796034844524,
     65.63
+   ],
+   [
+    1796035144379,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "MITO",
     "mcap": 343964.2814,
-    "ageDays": 0.14868662037037036,
-    "ch1": 0.22526,
+    "ageDays": 0.15215716435185186,
+    "ch1": 0.13254,
     "ch24": 21.643629999999998,
     "ok": false
    },
    {
     "name": "Fortnite2",
-    "mcap": 697731.696815028,
-    "ageDays": 1.4698903240740742,
-    "ch1": -0.06422,
-    "ch24": 2.39067,
+    "mcap": 680389.900105295,
+    "ageDays": 1.4733608680555557,
+    "ch1": -0.0673,
+    "ch24": 2.27034,
     "ok": false
    },
    {
     "name": "KarenBench",
-    "mcap": 3527563.28575683,
-    "ageDays": 1.4979227314814816,
-    "ch1": 0.00496,
-    "ch24": -0.16741,
+    "mcap": 3550643.50257095,
+    "ageDays": 1.5013932754629629,
+    "ch1": -0.00012,
+    "ch24": -0.15697,
     "ok": false
    },
    {
     "name": "GROKTIMUS",
-    "mcap": 1512662.81530796,
-    "ageDays": 0.5083046759259259,
-    "ch1": 0.2964,
-    "ch24": 4.40337,
+    "mcap": 1453189.23788955,
+    "ageDays": 0.5117752199074074,
+    "ch1": 0.19784,
+    "ch24": 4.19092,
     "ok": true
    },
    {
-    "name": "STEADY",
-    "mcap": 593775.432862532,
-    "ageDays": 2.437089398148148,
-    "ch1": -0.0213,
-    "ch24": 1.38749,
+    "name": "Bully",
+    "mcap": 315214.2604,
+    "ageDays": 0.864518275462963,
+    "ch1": -0.15521000000000001,
+    "ch24": 9.30579,
     "ok": false
    },
    {
-    "name": "CEO",
-    "mcap": 398512.6943,
-    "ageDays": 1.6263833796296296,
-    "ch1": 0.10213,
-    "ch24": -0.15062,
+    "name": "STEADY",
+    "mcap": 589466.250645346,
+    "ageDays": 2.44055994212963,
+    "ch1": -0.00782,
+    "ch24": 1.3241399999999999,
     "ok": false
    }
   ],
