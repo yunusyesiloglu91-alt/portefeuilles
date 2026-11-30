@@ -36,7 +36,7 @@
      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
      "t": 1795668544363,
      "entry": 0.019380173554952453,
-     "last": 0.015467396511260181,
+     "last": 0.015339562226864051,
      "peak": 0.019380173554952453,
      "qty": 479.45201488716083,
      "cost": 9.385720464429115
@@ -51245,61 +51245,68 @@
    39.65,
    30.73,
    23.17
+  ],
+  [
+   1796004544623,
+   93.49,
+   39.65,
+   30.73,
+   23.11
   ]
  ],
  "watch": [
   {
    "name": "ZEC",
-   "score": 75,
-   "mcap": 85531227.9498169,
-   "ageDays": 20787.051438344908,
+   "score": 67,
+   "mcap": 84421205.3974818,
+   "ageDays": 20787.08963684028,
+   "ok": false,
+   "why": "ni site ni réseaux sociaux"
+  },
+  {
+   "name": "CATE",
+   "score": 65,
+   "mcap": 17249145.4633976,
+   "ageDays": 20787.08963684028,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "ANSEM",
+   "score": 65,
+   "mcap": 16270748.4704683,
+   "ageDays": 20787.08963684028,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "BRUH",
+   "score": 64,
+   "mcap": 14617915.8442839,
+   "ageDays": 20787.08963684028,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "ANTFUN",
+   "score": 60,
+   "mcap": 13532393.9877069,
+   "ageDays": 142.9021715625,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "HYPE",
-   "score": 67,
-   "mcap": 54384558.672761,
-   "ageDays": 20787.051438344908,
+   "score": 59,
+   "mcap": 53549073.5150916,
+   "ageDays": 20787.08963684028,
    "ok": false,
    "why": "liquidité très faible"
-  },
-  {
-   "name": "CATE",
-   "score": 65,
-   "mcap": 17188323.6085589,
-   "ageDays": 20787.051438344908,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "MET",
-   "score": 62,
-   "mcap": 88666220.490881,
-   "ageDays": 20787.051438344908,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
-   "name": "MPLX",
-   "score": 62,
-   "mcap": 26002058.4971812,
-   "ageDays": 20787.051438344908,
-   "ok": false,
-   "why": "ni site ni réseaux sociaux"
-  },
-  {
-   "name": "ANTFUN",
-   "score": 60,
-   "mcap": 12689007.249896,
-   "ageDays": 142.86397306712962,
-   "ok": false,
-   "why": "pas à un nouveau record"
   }
  ],
  "notes": [],
- "lastScan": 1796001244273,
- "lastRun": 1796004244154,
+ "lastScan": 1796004544623,
+ "lastRun": 1796004544623,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -80613,55 +80620,59 @@
    [
     1796004244154,
     65.63
+   ],
+   [
+    1796004544623,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "ZOTH",
-    "mcap": 712302.87,
-    "ageDays": 0.37213141203703703,
-    "ch1": 0.04473,
-    "ch24": 1.0672,
+    "mcap": 717760.922,
+    "ageDays": 0.3756090625,
+    "ch1": 0.06173,
+    "ch24": 1.08304,
     "ok": true
    },
    {
     "name": "XTEN",
-    "mcap": 500833.5087,
-    "ageDays": 0.16695780092592594,
-    "ch1": 0.08438000000000001,
-    "ch24": 0.5458,
+    "mcap": 506505.0276,
+    "ageDays": 0.17043545138888888,
+    "ch1": 0.09210000000000002,
+    "ch24": 0.5633,
     "ok": false
    },
    {
     "name": "KarenBench",
-    "mcap": 4095327.22572849,
-    "ageDays": 1.1437517824074075,
-    "ch1": -0.05562,
-    "ch24": 1.12027,
+    "mcap": 4337402.1316527,
+    "ageDays": 1.1472294328703703,
+    "ch1": -0.01651,
+    "ch24": 1.33501,
     "ok": false
    },
    {
     "name": "Fortnite2",
-    "mcap": 528558.044355658,
-    "ageDays": 1.115719375,
-    "ch1": -0.25178,
-    "ch24": 1.91201,
-    "ok": false
-   },
-   {
-    "name": "fuck",
-    "mcap": 303878.119029898,
-    "ageDays": 0.1520619675925926,
-    "ch1": 0.84199,
-    "ch24": 10.02659,
+    "mcap": 541557.760440104,
+    "ageDays": 1.119197025462963,
+    "ch1": -0.18859,
+    "ch24": 2.30631,
     "ok": false
    },
    {
     "name": "Dogetimus",
-    "mcap": 2503109.74980487,
-    "ageDays": 0.13588141203703705,
-    "ch1": 1.7732400000000001,
-    "ch24": 6.80894,
+    "mcap": 2626118.87776823,
+    "ageDays": 0.1393590625,
+    "ch1": 2.1444,
+    "ch24": 7.19269,
+    "ok": false
+   },
+   {
+    "name": "fuck",
+    "mcap": 465551.1744,
+    "ageDays": 0.024717858796296295,
+    "ch1": 5.381760000000001,
+    "ch24": 5.381760000000001,
     "ok": false
    }
   ],
