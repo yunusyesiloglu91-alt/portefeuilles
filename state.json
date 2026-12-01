@@ -25,7 +25,7 @@
      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH",
      "t": 1795641843832,
      "entry": 0.012440454752755205,
-     "last": 0.010527078726339529,
+     "last": 0.010522428866298393,
      "peak": 0.012440454752755205,
      "qty": 759.5584265260942,
      "cost": 9.54469922956749
@@ -36,7 +36,7 @@
      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
      "t": 1795668544363,
      "entry": 0.019380173554952453,
-     "last": 0.01519641777173983,
+     "last": 0.015214418138224663,
      "peak": 0.019380173554952453,
      "qty": 479.45201488716083,
      "cost": 9.385720464429115
@@ -52869,61 +52869,68 @@
    39.71,
    30.78,
    22.91
+  ],
+  [
+   1796090044749,
+   93.39,
+   39.7,
+   30.77,
+   22.92
   ]
  ],
  "watch": [
   {
-   "name": "ZEC",
-   "score": 75,
-   "mcap": 92033862.9484784,
-   "ageDays": 214.0374792013889,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
    "name": "CLOUD",
    "score": 72,
-   "mcap": 31784493.8323627,
-   "ageDays": 865.3625486458334,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
-   "name": "Fartcoin",
-   "score": 70,
-   "mcap": 82756946.0988817,
-   "ageDays": 773.7842268865741,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "HYPE",
-   "score": 67,
-   "mcap": 56755472.896862,
-   "ageDays": 214.0409977199074,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
-   "name": "MET",
-   "score": 62,
-   "mcap": 98852609.7381648,
-   "ageDays": 213.98172688657408,
+   "mcap": 34504529.4601742,
+   "ageDays": 865.4007494097223,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "USELESS",
-   "score": 62,
-   "mcap": 81640929.6294829,
-   "ageDays": 214.03877549768518,
+   "score": 70,
+   "mcap": 81968694.6510732,
+   "ageDays": 214.07697626157406,
    "ok": false,
-   "why": "bien plus de vendeurs que d’acheteurs"
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "ZEC",
+   "score": 67,
+   "mcap": 91056447.5474566,
+   "ageDays": 214.07567996527777,
+   "ok": false,
+   "why": "ni site ni réseaux sociaux"
+  },
+  {
+   "name": "MPLX",
+   "score": 67,
+   "mcap": 24156138.0545163,
+   "ageDays": 214.07661746527776,
+   "ok": false,
+   "why": "ni site ni réseaux sociaux"
+  },
+  {
+   "name": "HYPE",
+   "score": 59,
+   "mcap": 55746724.7160851,
+   "ageDays": 214.0791984837963,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "STONK",
+   "score": 52,
+   "mcap": 24594484.0826313,
+   "ageDays": 57.83084200231482,
+   "ok": false,
+   "why": "liquidité très faible"
   }
  ],
  "notes": [],
- "lastScan": 1796086744203,
- "lastRun": 1796089744457,
+ "lastScan": 1796090044749,
+ "lastRun": 1796090044749,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -83165,55 +83172,59 @@
    [
     1796089744457,
     65.63
+   ],
+   [
+    1796090044749,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "XTEN",
-    "mcap": 380697.0157,
-    "ageDays": 0.09552612268518519,
-    "ch1": 1.08082,
-    "ch24": 53.95474,
+    "mcap": 384666.2133,
+    "ageDays": 0.09900172453703704,
+    "ch1": 0.94982,
+    "ch24": 54.5277,
     "ok": false
    },
    {
     "name": "INFINITE",
-    "mcap": 431062.168339768,
-    "ageDays": 0.4893339930555556,
-    "ch1": -0.15689999999999998,
-    "ch24": 16.25714,
+    "mcap": 437589.937343645,
+    "ageDays": 0.4928095949074074,
+    "ch1": -0.07287,
+    "ch24": 16.51847,
     "ok": false
    },
    {
     "name": "Moneymax",
     "mcap": 546450.0667,
-    "ageDays": 0.07914880787037037,
+    "ageDays": 0.08262440972222222,
     "ch1": -0.13086,
     "ch24": 11.47874,
     "ok": false
    },
    {
     "name": "KarenBench",
-    "mcap": 4190923.83827561,
-    "ageDays": 2.1333386226851854,
-    "ch1": -0.07586999999999999,
-    "ch24": -0.07085,
+    "mcap": 4186510.18902939,
+    "ageDays": 2.136814224537037,
+    "ch1": -0.08524,
+    "ch24": -0.021070000000000002,
     "ok": false
    },
    {
     "name": "GROKTIMUS",
-    "mcap": 2004060.43445298,
-    "ageDays": 1.1437205671296296,
-    "ch1": -0.07536,
-    "ch24": 3.07299,
+    "mcap": 1739242.78869572,
+    "ageDays": 1.1471961689814816,
+    "ch1": -0.2107,
+    "ch24": 2.2786600000000004,
     "ok": false
    },
    {
-    "name": "ILLAMA",
-    "mcap": 368990.52634588,
-    "ageDays": 0.14928769675925926,
-    "ch1": -0.31772,
-    "ch24": 0.53592,
+    "name": "INFINITE",
+    "mcap": 495193.915,
+    "ageDays": 0.027635983796296296,
+    "ch1": 0.38417,
+    "ch24": 0.38417,
     "ok": false
    }
   ],
