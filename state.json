@@ -25,7 +25,7 @@
      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH",
      "t": 1795641843832,
      "entry": 0.012440454752755205,
-     "last": 0.011705907895310962,
+     "last": 0.011340254786297719,
      "peak": 0.012440454752755205,
      "qty": 759.5584265260942,
      "cost": 9.54469922956749
@@ -36,7 +36,7 @@
      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
      "t": 1795668544363,
      "entry": 0.019380173554952453,
-     "last": 0.014024590424863944,
+     "last": 0.013857255525471917,
      "peak": 0.019380173554952453,
      "qty": 479.45201488716083,
      "cost": 9.385720464429115
@@ -54514,61 +54514,68 @@
    39.81,
    30.85,
    23.28
+  ],
+  [
+   1796231644127,
+   93.83,
+   39.9,
+   30.93,
+   23
   ]
  ],
  "watch": [
   {
-   "name": "TROLL",
+   "name": "ZEC",
    "score": 75,
-   "mcap": 24166059.6676433,
-   "ageDays": 590.2907294907408,
+   "mcap": 88620252.9216134,
+   "ageDays": 215.71456165509258,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "ZEC",
-   "score": 72,
-   "mcap": 90892972.5634868,
-   "ageDays": 206.9538660648148,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
    "name": "HYPE",
    "score": 67,
-   "mcap": 55565881.4375645,
-   "ageDays": 215.06184060185186,
+   "mcap": 55681936.4916956,
+   "ageDays": 215.7180801736111,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "MPLX",
-   "score": 67,
-   "mcap": 24606524.9284566,
-   "ageDays": 215.05925958333333,
+   "name": "ANSEM",
+   "score": 65,
+   "mcap": 19540529.6651192,
+   "ageDays": 168.8390755439815,
    "ok": false,
-   "why": "ni site ni réseaux sociaux"
+   "why": "pas à un nouveau record"
   },
   {
    "name": "USELESS",
    "score": 62,
-   "mcap": 90880011.6464318,
-   "ageDays": 215.05961837962963,
+   "mcap": 97233561.3809609,
+   "ageDays": 215.7158579513889,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "CLOUD",
+   "name": "BOME",
    "score": 62,
-   "mcap": 27093533.9441653,
-   "ageDays": 866.3833915277778,
+   "mcap": 35837252.0903165,
+   "ageDays": 215.71548758101852,
    "ok": false,
-   "why": "liquidité très faible"
+   "why": "bien plus de vendeurs que d’acheteurs"
+  },
+  {
+   "name": "CATE",
+   "score": 60,
+   "mcap": 20508301.8661641,
+   "ageDays": 129.0287167476852,
+   "ok": false,
+   "why": "pas à un nouveau record"
   }
  ],
  "notes": [],
- "lastScan": 1796206513249,
- "lastRun": 1796207644571,
+ "lastScan": 1796231644127,
+ "lastRun": 1796231644127,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -85750,40 +85757,60 @@
    [
     1796207644571,
     65.63
+   ],
+   [
+    1796231644127,
+    65.63
    ]
   ],
   "watch": [
    {
-    "name": "BUFFETT",
-    "mcap": 1053641.75698153,
-    "ageDays": 0.1977265162037037,
-    "ch1": 0.12337,
-    "ch24": 19.67775,
+    "name": "BUFFETTINU",
+    "mcap": 420523.338921939,
+    "ageDays": 0.1743764699074074,
+    "ch1": 0.31897,
+    "ch24": 7.26595,
     "ok": false
    },
    {
     "name": "Warren",
-    "mcap": 834239.64057,
-    "ageDays": 0.4696709606481482,
-    "ch1": -0.56967,
-    "ch24": 31.8391,
+    "mcap": 1151424.10236,
+    "ageDays": 0.747443599537037,
+    "ch1": 0.31139,
+    "ch24": 44.324780000000004,
+    "ok": true
+   },
+   {
+    "name": "ZOTH",
+    "mcap": 463151.1619,
+    "ageDays": 0.11186489583333334,
+    "ch1": 0.09742,
+    "ch24": 0.35643,
+    "ok": false
+   },
+   {
+    "name": "XTEN",
+    "mcap": 454375.1145,
+    "ageDays": 0.10900609953703704,
+    "ch1": 0.11468,
+    "ch24": 0.56991,
     "ok": false
    },
    {
     "name": "Jellykit",
-    "mcap": 819529.9391115,
-    "ageDays": 0.11631447916666666,
-    "ch1": 2.09434,
-    "ch24": 27.905189999999997,
+    "mcap": 562301.3060869,
+    "ageDays": 0.3940871180555556,
+    "ch1": 0.21106999999999998,
+    "ch24": 18.83262,
     "ok": false
    },
    {
     "name": "CatBoy",
-    "mcap": 2234038.52342051,
-    "ageDays": 0.4278075347222222,
-    "ch1": -0.04437,
-    "ch24": 23.194319999999998,
-    "ok": false
+    "mcap": 2077859.83633997,
+    "ageDays": 0.7055801736111111,
+    "ch1": 0.12374,
+    "ch24": 21.502930000000003,
+    "ok": true
    }
   ],
   "paused": true
