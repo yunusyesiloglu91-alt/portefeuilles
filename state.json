@@ -25,7 +25,7 @@
      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH",
      "t": 1795641843832,
      "entry": 0.012440454752755205,
-     "last": 0.010169772785588694,
+     "last": 0.010074069320391716,
      "peak": 0.012440454752755205,
      "qty": 759.5584265260942,
      "cost": 9.54469922956749
@@ -55206,61 +55206,68 @@
    39.99,
    30.99,
    21.58
+  ],
+  [
+   1796311744098,
+   92.49,
+   39.98,
+   30.99,
+   21.51
   ]
  ],
  "watch": [
   {
-   "name": "SI",
+   "name": "neet",
+   "score": 75,
+   "mcap": 20646985.8370262,
+   "ageDays": 216.64404048611112,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "TROLL",
    "score": 70,
-   "mcap": 17430175.6351822,
-   "ageDays": 72.9507299074074,
+   "mcap": 22589030.8012995,
+   "ageDays": 591.8740520601851,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "ZEC",
    "score": 67,
-   "mcap": 93985900.2336742,
-   "ageDays": 208.4989937962963,
+   "mcap": 98727825.981071,
+   "ageDays": 208.53718863425925,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "USELESS",
    "score": 62,
-   "mcap": 94516117.3934968,
-   "ageDays": 216.6047461111111,
+   "mcap": 94543190.6388068,
+   "ageDays": 216.64294094907407,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "TROLL",
-   "score": 60,
-   "mcap": 21481969.9266753,
-   "ageDays": 591.8358572222222,
+   "name": "SI",
+   "score": 47,
+   "mcap": 19684373.3009387,
+   "ageDays": 72.98892474537037,
    "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "CATE",
-   "score": 60,
-   "mcap": 18560812.1621544,
-   "ageDays": 129.9176049074074,
-   "ok": false,
-   "why": "pas à un nouveau record"
+   "why": "déjà +150 % sur 7 j"
   },
   {
    "name": "QTC",
    "score": 45,
-   "mcap": 23555118.6993734,
-   "ageDays": 20.963797037037036,
+   "mcap": 20492798.0431566,
+   "ageDays": 21.001991875,
    "ok": false,
-   "why": "rotation élevée (30 %/j)"
+   "why": "rotation élevée (36 %/j)"
   }
  ],
  "notes": [],
- "lastScan": 1796308444064,
- "lastRun": 1796311444198,
+ "lastScan": 1796311744098,
+ "lastRun": 1796311744098,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -86838,31 +86845,27 @@
    [
     1796311444198,
     65.63
+   ],
+   [
+    1796311744098,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "BUFFETTINU",
-    "mcap": 673162.2038,
-    "ageDays": 0.17191201388888888,
-    "ch1": 0.8980899999999999,
-    "ch24": 13.76932,
-    "ok": false
-   },
-   {
-    "name": "S-CLAUDIA",
-    "mcap": 499338.773657129,
-    "ageDays": 0.5792615509259259,
-    "ch1": -0.07404,
-    "ch24": 0.77066,
+    "mcap": 684101.7442,
+    "ageDays": 0.1753830787037037,
+    "ch1": 0.83408,
+    "ch24": 14.00933,
     "ok": false
    },
    {
     "name": "MARS",
-    "mcap": 1301626.96684,
-    "ageDays": 0.48372914351851853,
-    "ch1": 0.0958,
-    "ch24": 2.97884,
+    "mcap": 1383362.37497348,
+    "ageDays": 0.48720020833333333,
+    "ch1": 0.054150000000000004,
+    "ch24": 3.2286900000000003,
     "ok": true
    }
   ],
