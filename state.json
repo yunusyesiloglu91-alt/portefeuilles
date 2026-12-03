@@ -55367,61 +55367,68 @@
    40,
    31,
    21.6
+  ],
+  [
+   1796318643294,
+   92.59,
+   39.99,
+   31,
+   21.6
   ]
  ],
  "watch": [
   {
-   "name": "TROLL",
-   "score": 70,
-   "mcap": 22142199.8357274,
-   "ageDays": 591.9122494791667,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "USELESS",
-   "score": 62,
-   "mcap": 88630685.7996823,
-   "ageDays": 216.68113836805554,
+   "name": "ZEC",
+   "score": 67,
+   "mcap": 98008883.7844871,
+   "ageDays": 208.61704043981482,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
+   "name": "USELESS",
+   "score": 62,
+   "mcap": 88681353.127805,
+   "ageDays": 216.72279275462964,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "SI",
+   "score": 62,
+   "mcap": 18386217.70677,
+   "ageDays": 73.06877655092593,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "QTC",
+   "score": 60,
+   "mcap": 19658223.0910991,
+   "ageDays": 21.081843680555554,
+   "ok": false,
+   "why": "rotation élevée (39 %/j)"
+  },
+  {
    "name": "CATE",
    "score": 60,
-   "mcap": 19819041.9985959,
-   "ageDays": 129.99399716435184,
+   "mcap": 18854923.5622043,
+   "ageDays": 130.03565155092593,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "CLAUDIA",
-   "score": 50,
-   "mcap": 10509907.2781337,
-   "ageDays": 57.610814293981484,
+   "name": "SPCX",
+   "score": 55,
+   "mcap": 14673106.1946238,
+   "ageDays": 174.06031590277777,
    "ok": false,
-   "why": "rotation élevée (25 %/j)"
-  },
-  {
-   "name": "SI",
-   "score": 47,
-   "mcap": 18864333.7066165,
-   "ageDays": 73.02712216435185,
-   "ok": false,
-   "why": "déjà +150 % sur 7 j"
-  },
-  {
-   "name": "QTC",
-   "score": 45,
-   "mcap": 20462339.2741349,
-   "ageDays": 21.04018929398148,
-   "ok": false,
-   "why": "rotation élevée (37 %/j)"
+   "why": "rotation élevée (26 %/j)"
   }
  ],
  "notes": [],
- "lastScan": 1796315044355,
- "lastRun": 1796318343823,
+ "lastScan": 1796318643294,
+ "lastRun": 1796318643294,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -87091,23 +87098,35 @@
    [
     1796318343823,
     65.63
+   ],
+   [
+    1796318643294,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "MARS",
-    "mcap": 814133.566858804,
-    "ageDays": 0.5635859143518519,
-    "ch1": -0.22640999999999997,
-    "ch24": 1.42624,
+    "mcap": 764287.660159181,
+    "ageDays": 0.5670520138888889,
+    "ch1": -0.21306,
+    "ch24": 1.33629,
     "ok": false
    },
    {
     "name": "Warren",
-    "mcap": 382293.01299,
-    "ageDays": 1.7509123032407408,
-    "ch1": 0.13647,
-    "ch24": -0.6420999999999999,
+    "mcap": 382520.16579,
+    "ageDays": 1.7543784027777778,
+    "ch1": 0.10586000000000001,
+    "ch24": -0.58087,
+    "ok": false
+   },
+   {
+    "name": "QMEOW",
+    "mcap": 337049.041571977,
+    "ageDays": 0.053290439814814815,
+    "ch1": 0.05713,
+    "ch24": 0.40086,
     "ok": false
    }
   ],
