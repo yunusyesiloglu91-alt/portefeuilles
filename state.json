@@ -25,7 +25,7 @@
      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH",
      "t": 1795641843832,
      "entry": 0.012440454752755205,
-     "last": 0.01084763692080287,
+     "last": 0.010795667022203213,
      "peak": 0.012440454752755205,
      "qty": 759.5584265260942,
      "cost": 9.54469922956749
@@ -36,7 +36,7 @@
      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
      "t": 1795668544363,
      "entry": 0.019380173554952453,
-     "last": 0.0136655566647839,
+     "last": 0.013695319075249979,
      "peak": 0.019380173554952453,
      "qty": 479.45201488716083,
      "cost": 9.385720464429115
@@ -54787,61 +54787,68 @@
    39.91,
    30.93,
    22.58
+  ],
+  [
+   1796258644505,
+   93.4,
+   39.91,
+   30.93,
+   22.56
   ]
  ],
  "watch": [
   {
-   "name": "ZEC",
+   "name": "TROLL",
    "score": 75,
-   "mcap": 86636028.7704598,
-   "ageDays": 215.98540090277777,
+   "mcap": 23415683.8536544,
+   "ageDays": 591.2594734375,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "TROLL",
+   "name": "neet",
    "score": 75,
-   "mcap": 23038416.5474172,
-   "ageDays": 591.2178083101852,
+   "mcap": 21126074.273731,
+   "ageDays": 216.02946186342592,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "SPCXx",
    "score": 72,
-   "mcap": 82471303.2967997,
-   "ageDays": 71.23830599537037,
+   "mcap": 82730113.8971394,
+   "ageDays": 71.27997112268518,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "HYPE",
    "score": 67,
-   "mcap": 54374552.1465908,
-   "ageDays": 215.9889194212963,
+   "mcap": 54224188.4525885,
+   "ageDays": 216.0305845486111,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "CLOUD",
+   "score": 67,
+   "mcap": 29979258.1490668,
+   "ageDays": 867.352135474537,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 20287618.6309414,
-   "ageDays": 129.29955599537038,
+   "mcap": 20146758.2252239,
+   "ageDays": 129.3412211226852,
    "ok": false,
    "why": "pas à un nouveau record"
-  },
-  {
-   "name": "USELESS",
-   "score": 62,
-   "mcap": 97304195.3382431,
-   "ageDays": 215.9866971990741,
-   "ok": false,
-   "why": "liquidité très faible"
   }
  ],
  "notes": [],
- "lastScan": 1796255044638,
- "lastRun": 1796258344334,
+ "lastScan": 1796258644505,
+ "lastRun": 1796258644505,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -86179,23 +86186,27 @@
    [
     1796258344334,
     65.63
+   ],
+   [
+    1796258644505,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "Warren",
-    "mcap": 1023700.63383,
-    "ageDays": 1.0564737731481482,
-    "ch1": 0.17074,
-    "ch24": 0.67984,
-    "ok": false
+    "mcap": 1037260.97979,
+    "ageDays": 1.059947974537037,
+    "ch1": 0.14737999999999998,
+    "ch24": 1.06426,
+    "ok": true
    },
    {
     "name": "Jellykit",
-    "mcap": 510203.585269125,
-    "ageDays": 0.7031172916666667,
-    "ch1": -0.15478,
-    "ch24": 16.99511,
+    "mcap": 490215.050657161,
+    "ageDays": 0.7065914930555556,
+    "ch1": -0.04645,
+    "ch24": 16.2901,
     "ok": false
    }
   ],
