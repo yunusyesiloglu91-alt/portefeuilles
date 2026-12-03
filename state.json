@@ -55521,61 +55521,68 @@
    39.97,
    30.98,
    21.67
+  ],
+  [
+   1796325245107,
+   92.61,
+   39.97,
+   30.98,
+   21.67
   ]
  ],
  "watch": [
   {
-   "name": "ZEC",
-   "score": 67,
-   "mcap": 95800743.1058464,
-   "ageDays": 208.6552392013889,
+   "name": "SI",
+   "score": 70,
+   "mcap": 17498634.7914173,
+   "ageDays": 73.14518642361111,
    "ok": false,
-   "why": "liquidité très faible"
+   "why": "pas à un nouveau record"
   },
   {
    "name": "USELESS",
    "score": 62,
-   "mcap": 82697276.9373059,
-   "ageDays": 216.76099151620372,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
-   "name": "SI",
-   "score": 62,
-   "mcap": 18685364.3904723,
-   "ageDays": 73.1069753125,
+   "mcap": 83294189.5465205,
+   "ageDays": 216.79920262731483,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "CATE",
    "score": 60,
-   "mcap": 18504871.0938038,
-   "ageDays": 130.0738503125,
+   "mcap": 18490089.1119135,
+   "ageDays": 130.11206142361112,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "SPCX",
-   "score": 57,
-   "mcap": 14711208.0265699,
-   "ageDays": 56.15779707175926,
-   "ok": false,
-   "why": "liquidité très faible"
-  },
-  {
    "name": "QTC",
    "score": 50,
-   "mcap": 17900661.3732981,
-   "ageDays": 21.12004244212963,
+   "mcap": 17609505.3888602,
+   "ageDays": 21.15825355324074,
    "ok": false,
-   "why": "rotation élevée (44 %/j)"
+   "why": "rotation élevée (45 %/j)"
+  },
+  {
+   "name": "CLAUDIA",
+   "score": 45,
+   "mcap": 9946599.7406646,
+   "ageDays": 57.72887855324074,
+   "ok": false,
+   "why": "rotation élevée (27 %/j)"
+  },
+  {
+   "name": "HYPE",
+   "score": 44,
+   "mcap": 52722247.2960392,
+   "ageDays": 216.80142484953703,
+   "ok": false,
+   "why": "rotation élevée (30 %/j)"
   }
  ],
  "notes": [],
- "lastScan": 1796321943667,
- "lastRun": 1796324944131,
+ "lastScan": 1796325245107,
+ "lastRun": 1796325245107,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -87333,23 +87340,27 @@
    [
     1796324944131,
     65.63
+   ],
+   [
+    1796325245107,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "MARS",
-    "mcap": 515519.225275805,
-    "ageDays": 0.6399783680555555,
-    "ch1": -0.1834,
-    "ch24": 0.57585,
+    "mcap": 578382.822001626,
+    "ageDays": 0.6434618865740741,
+    "ch1": -0.03226,
+    "ch24": 0.76801,
     "ok": false
    },
    {
     "name": "Warren",
-    "mcap": 389290.62522,
-    "ageDays": 1.8273047569444445,
-    "ch1": 0.01789,
-    "ch24": -0.56696,
+    "mcap": 391495.71489,
+    "ageDays": 1.830788275462963,
+    "ch1": -0.08654,
+    "ch24": -0.53215,
     "ok": false
    }
   ],
