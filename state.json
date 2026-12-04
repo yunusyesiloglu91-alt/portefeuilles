@@ -55990,61 +55990,68 @@
    39.99,
    31,
    21.85
+  ],
+  [
+   1796345645486,
+   92.87,
+   40,
+   31.01,
+   21.86
   ]
  ],
  "watch": [
   {
-   "name": "SPCXx",
+   "name": "CLOUD",
    "score": 72,
-   "mcap": 81327780.6398763,
-   "ageDays": 72.24872923611112,
+   "mcap": 30934456.2442683,
+   "ageDays": 868.3590912731481,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "SI",
-   "score": 70,
-   "mcap": 16883703.5844858,
-   "ageDays": 73.34310423611112,
+   "name": "hSOL",
+   "score": 67,
+   "mcap": 36480890.6223169,
+   "ageDays": 23.420607476851853,
    "ok": false,
-   "why": "pas à un nouveau record"
+   "why": "ni site ni réseaux sociaux"
   },
   {
-   "name": "SPCX",
-   "score": 70,
-   "mcap": 14739367.9146953,
-   "ageDays": 174.33464358796297,
+   "name": "MPLX",
+   "score": 67,
+   "mcap": 22117090.0353921,
+   "ageDays": 217.0349593287037,
    "ok": false,
-   "why": "pas à un nouveau record"
+   "why": "ni site ni réseaux sociaux"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 19030749.7418684,
-   "ageDays": 130.3099792361111,
+   "mcap": 18801947.1992995,
+   "ageDays": 130.3481769212963,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "USELESS",
    "score": 62,
-   "mcap": 85026873.7365725,
-   "ageDays": 216.9971204398148,
+   "mcap": 84058604.3956441,
+   "ageDays": 217.035318125,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
    "name": "ANSEM",
    "score": 60,
-   "mcap": 18193556.8771001,
-   "ageDays": 170.1203380324074,
+   "mcap": 17875889.7958219,
+   "ageDays": 170.1585357175926,
    "ok": false,
    "why": "pas à un nouveau record"
   }
  ],
  "notes": [],
- "lastScan": 1796342345206,
- "lastRun": 1796345344446,
+ "lastScan": 1796345645486,
+ "lastRun": 1796345645486,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -88070,31 +88077,51 @@
    [
     1796345344446,
     65.63
+   ],
+   [
+    1796345645486,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "QEPE",
-    "mcap": 2461490.4972047,
-    "ageDays": 0.192030625,
-    "ch1": 0.09672,
-    "ch24": 8.20031,
+    "mcap": 2363653.0831992,
+    "ageDays": 0.19551488425925925,
+    "ch1": -0.009130000000000001,
+    "ch24": 7.83462,
     "ok": false
    },
    {
     "name": "qOMPUTE",
-    "mcap": 844142.452627622,
-    "ageDays": 0.0701093287037037,
-    "ch1": 0.45997,
-    "ch24": 1.16572,
+    "mcap": 932210.643691487,
+    "ageDays": 0.07359358796296296,
+    "ch1": 0.7393000000000001,
+    "ch24": 1.39166,
+    "ok": false
+   },
+   {
+    "name": "QLESS",
+    "mcap": 337117.683296792,
+    "ageDays": 0.07006349537037038,
+    "ch1": -0.14714,
+    "ch24": 0.22472999999999999,
+    "ok": false
+   },
+   {
+    "name": "genny",
+    "mcap": 350602.1963,
+    "ageDays": 0.02514451388888889,
+    "ch1": 8.64621,
+    "ch24": 8.64621,
     "ok": false
    },
    {
     "name": "Warren",
-    "mcap": 327789.28266,
-    "ageDays": 2.063419513888889,
-    "ch1": 0.21742999999999998,
-    "ch24": -0.6330100000000001,
+    "mcap": 306103.66164,
+    "ageDays": 2.066903773148148,
+    "ch1": 0.19015,
+    "ch24": -0.66806,
     "ok": false
    }
   ],
