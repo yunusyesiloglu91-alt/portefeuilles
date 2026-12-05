@@ -25,7 +25,7 @@
      "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
      "t": 1796420643278,
      "entry": 51.42354597707557,
-     "last": 51.464492836915,
+     "last": 51.34075365486056,
      "peak": 51.42354597707557,
      "qty": 0.14668481563082408,
      "cost": 7.619245818919732
@@ -57654,61 +57654,68 @@
    40.03,
    31.03,
    20.29
+  ],
+  [
+   1796430544929,
+   91.33,
+   40.03,
+   31.03,
+   20.27
   ]
  ],
  "watch": [
   {
-   "name": "Fartcoin",
-   "score": 70,
-   "mcap": 57932189.4693528,
-   "ageDays": 777.7251903819445,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "POPCAT",
-   "score": 65,
-   "mcap": 21674605.2048298,
-   "ageDays": 1088.0651903819444,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
    "name": "TROLL",
    "score": 65,
-   "mcap": 19514090.2041924,
-   "ageDays": 593.2108501041666,
+   "mcap": 19544238.4278627,
+   "ageDays": 593.2490616782408,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "BOME",
+   "name": "CATE",
+   "score": 65,
+   "mcap": 16732477.9511488,
+   "ageDays": 131.3308093634259,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "ANSEM",
    "score": 60,
-   "mcap": 26659873.6959298,
-   "ageDays": 217.97936862268517,
+   "mcap": 14994610.7883491,
+   "ageDays": 171.1411681597222,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "STONK",
    "score": 57,
-   "mcap": 31075697.3494222,
-   "ageDays": 114.52943806712963,
+   "mcap": 32763352.8129583,
+   "ageDays": 114.5676496412037,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "ZEC",
+   "name": "MPLX",
    "score": 52,
-   "mcap": 98998157.6619384,
-   "ageDays": 209.87398667824075,
+   "mcap": 19236946.462606,
+   "ageDays": 410.12714038194446,
    "ok": false,
-   "why": "rotation élevée (26 %/j)"
+   "why": "ni site ni réseaux sociaux"
+  },
+  {
+   "name": "SQI",
+   "score": 45,
+   "mcap": 15552988.9639103,
+   "ageDays": 0.17141121527777778,
+   "ok": false,
+   "why": "moins de 7 jours"
   }
  ],
  "notes": [],
- "lastScan": 1796427243449,
- "lastRun": 1796430245794,
+ "lastScan": 1796430544929,
+ "lastRun": 1796430544929,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -90674,29 +90681,33 @@
    [
     1796430245794,
     65.63
+   ],
+   [
+    1796430544929,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "Jesus",
-    "mcap": 450386.1876,
-    "ageDays": 0.7857383564814815,
-    "ch1": -0.33665999999999996,
-    "ch24": 15.635119999999999,
+    "mcap": 508662.3685,
+    "ageDays": 0.7892005671296296,
+    "ch1": -0.17714,
+    "ch24": 17.787570000000002,
     "ok": false
    },
    {
     "name": "QI",
-    "mcap": 3315301.26167083,
-    "ageDays": 0.9100554861111111,
-    "ch1": -0.025179999999999998,
-    "ch24": 29.039389999999997,
+    "mcap": 3297951.41441589,
+    "ageDays": 0.9135176967592593,
+    "ch1": -0.038239999999999996,
+    "ch24": 28.882179999999998,
     "ok": false
    },
    {
     "name": "SQI",
     "mcap": 15552988.9639103,
-    "ageDays": 0.16794900462962964,
+    "ageDays": 0.17141121527777778,
     "ch1": 0,
     "ch24": 0.01089,
     "ok": false
