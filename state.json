@@ -62979,61 +62979,68 @@
    39.85,
    30.89,
    17.87
+  ],
+  [
+   1796683743757,
+   88.62,
+   39.86,
+   30.89,
+   17.87
   ]
  ],
  "watch": [
   {
-   "name": "CLAUDIA",
-   "score": 80,
-   "mcap": 12308253.3062076,
-   "ageDays": 61.839970844907405,
+   "name": "Fartcoin",
+   "score": 70,
+   "mcap": 60866146.6803528,
+   "ageDays": 780.6939439467593,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "arc",
-   "score": 72,
-   "mcap": 32871069.9022314,
-   "ageDays": 220.91254028935185,
+   "name": "CLAUDIA",
+   "score": 70,
+   "mcap": 11852053.6096563,
+   "ageDays": 61.878168483796294,
    "ok": false,
-   "why": "bien plus de vendeurs que d’acheteurs"
+   "why": "pas à un nouveau record"
   },
   {
-   "name": "Fartcoin",
+   "name": "CHILLGUY",
    "score": 70,
-   "mcap": 61242973.51819,
-   "ageDays": 780.6557463078703,
+   "mcap": 7161218.58685931,
+   "ageDays": 220.94948792824073,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "ZEC",
    "score": 67,
-   "mcap": 77982788.6383271,
-   "ageDays": 212.80454260416667,
+   "mcap": 78914309.7076179,
+   "ageDays": 212.84274024305554,
    "ok": false,
    "why": "ni site ni réseaux sociaux"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 17397091.6059748,
-   "ageDays": 134.2231537152778,
+   "mcap": 17473885.6279299,
+   "ageDays": 134.26135135416666,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "ANSEM",
    "score": 57,
-   "mcap": 20373890.2628715,
-   "ageDays": 162.6355032523148,
+   "mcap": 20011957.7058089,
+   "ageDays": 162.6737008912037,
    "ok": false,
    "why": "liquidité très faible"
   }
  ],
  "notes": [],
- "lastScan": 1796680443481,
- "lastRun": 1796683443566,
+ "lastScan": 1796683743757,
+ "lastRun": 1796683743757,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -99043,47 +99050,35 @@
    [
     1796683443566,
     65.63
+   ],
+   [
+    1796683743757,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "LAURA",
-    "mcap": 1324852.64957303,
-    "ageDays": 0.915481087962963,
-    "ch1": 0.12083,
-    "ch24": 1.01673,
+    "mcap": 1231845.0363009,
+    "ageDays": 0.9189555208333333,
+    "ch1": 0.09458,
+    "ch24": 0.87515,
     "ok": false
    },
    {
     "name": "SATINU",
-    "mcap": 4756944.34992178,
-    "ageDays": 0.7474486805555556,
-    "ch1": 0.16992000000000002,
-    "ch24": 13.20565,
+    "mcap": 4523000.56287776,
+    "ageDays": 0.7509231134259259,
+    "ch1": 0.06631999999999999,
+    "ch24": 12.50702,
     "ok": true
-   },
-   {
-    "name": "MEME",
-    "mcap": 312974.761449186,
-    "ageDays": 0.7593352546296296,
-    "ch1": 0.02643,
-    "ch24": 0.6305499999999999,
-    "ok": true
-   },
-   {
-    "name": "MOTY",
-    "mcap": 765459.0085,
-    "ageDays": 0.030006550925925926,
-    "ch1": 6.22273,
-    "ch24": 6.22273,
-    "ok": false
    },
    {
     "name": "Suzy",
-    "mcap": 384462.691906565,
-    "ageDays": 3.4258514583333333,
-    "ch1": 0.03284,
-    "ch24": 0.24815,
+    "mcap": 409748.772730239,
+    "ageDays": 3.4293258912037037,
+    "ch1": 0.10427,
+    "ch24": 0.40035,
     "ok": false
    }
   ],
