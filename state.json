@@ -17,20 +17,8 @@
    "signal": "sous la moyenne 50 j"
   },
   "meme": {
-   "cash": 14.39828228737014,
-   "positions": [
-    {
-     "name": "QTC",
-     "addr": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
-     "pool": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
-     "t": 1796420643278,
-     "entry": 51.42354597707557,
-     "last": 39.33692269749354,
-     "peak": 51.42354597707557,
-     "qty": 0.14668481563082408,
-     "cost": 7.619245818919732
-    }
-   ]
+   "cash": 19.417430702218496,
+   "positions": []
   }
  },
  "trades": [
@@ -174,6 +162,16 @@
    "price": 0.008472625482149335,
    "usd": 6.3710995389685765,
    "ret": -0.332498658602857,
+   "reason": "stop −30 %"
+  },
+  {
+   "t": 1796632314603,
+   "sleeve": "meme",
+   "side": "vente",
+   "name": "QTC",
+   "price": 34.56286093337012,
+   "usd": 5.019148414848356,
+   "ret": -0.341253906996273,
    "reason": "stop −30 %"
   }
  ],
@@ -61784,61 +61782,68 @@
    39.99,
    31,
    18.63
+  ],
+  [
+   1796632314603,
+   88.74,
+   39.91,
+   30.93,
+   17.9
   ]
  ],
  "watch": [
   {
    "name": "ZEC",
    "score": 75,
-   "mcap": 83496051.1193892,
-   "ageDays": 211.95039519675925,
+   "mcap": 84556465.5289532,
+   "ageDays": 212.2474954050926,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "Fartcoin",
    "score": 70,
-   "mcap": 61070294.7838581,
-   "ageDays": 779.801598900463,
+   "mcap": 61619258.4694684,
+   "ageDays": 780.0986991087963,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "SPCX",
+   "name": "BIRB",
    "score": 70,
-   "mcap": 13789423.0331225,
-   "ageDays": 177.39367065972223,
+   "mcap": 16702314.2376,
+   "ageDays": 220.35544679398149,
    "ok": false,
    "why": "pas à un nouveau record"
-  },
-  {
-   "name": "HYPE",
-   "score": 67,
-   "mcap": 50694317.78661,
-   "ageDays": 220.0583697337963,
-   "ok": false,
-   "why": "liquidité très faible"
   },
   {
    "name": "CLAUDIA",
-   "score": 65,
-   "mcap": 9342136.12626297,
-   "ageDays": 60.9858234375,
+   "score": 70,
+   "mcap": 10186394.8751721,
+   "ageDays": 61.282923645833336,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "USELESS",
    "score": 62,
-   "mcap": 80208412.6469974,
-   "ageDays": 220.05614751157407,
+   "mcap": 82356151.9225261,
+   "ageDays": 220.35324771990742,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "STONK",
+   "score": 62,
+   "mcap": 36974738.3629548,
+   "ageDays": 124.19006484953704,
    "ok": false,
    "why": "liquidité très faible"
   }
  ],
  "notes": [],
- "lastScan": 1796606645145,
- "lastRun": 1796607245425,
+ "lastScan": 1796632314603,
+ "lastRun": 1796632314603,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -97164,32 +97169,44 @@
    [
     1796607245425,
     65.63
+   ],
+   [
+    1796632314603,
+    65.63
    ]
   ],
   "watch": [
    {
-    "name": "BITCOINER",
-    "mcap": 460500.839641926,
-    "ageDays": 0.021069733796296296,
-    "ch1": 9.51803,
-    "ch24": 9.51803,
-    "ok": false
-   },
-   {
-    "name": "qrBTC",
-    "mcap": 441435.279977865,
-    "ageDays": 0.9325512152777777,
-    "ch1": 0.21458,
-    "ch24": 3.60484,
-    "ok": false
-   },
-   {
     "name": "LAURA",
-    "mcap": 3097085.12727775,
-    "ageDays": 0.033558159722222224,
-    "ch1": 3.71448,
-    "ch24": 3.71448,
+    "mcap": 4520591.44470124,
+    "ageDays": 0.32371068287037036,
+    "ch1": 0.19204000000000002,
+    "ch24": 5.88139,
+    "ok": true
+   },
+   {
+    "name": "SATINU",
+    "mcap": 333851.885266153,
+    "ageDays": 0.15567827546296295,
+    "ch1": -0.38049999999999995,
+    "ch24": -0.00302,
     "ok": false
+   },
+   {
+    "name": "MEME",
+    "mcap": 641848.841805892,
+    "ageDays": 0.16756484953703704,
+    "ch1": 0.35823,
+    "ch24": 2.34393,
+    "ok": false
+   },
+   {
+    "name": "PumpFrog",
+    "mcap": 1509884.05941193,
+    "ageDays": 0.2640579050925926,
+    "ch1": 0.024569999999999998,
+    "ch24": 4.34142,
+    "ok": true
    }
   ],
   "paused": true
