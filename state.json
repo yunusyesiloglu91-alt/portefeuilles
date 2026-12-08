@@ -25,7 +25,7 @@
      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
      "t": 1796721544011,
      "entry": 0.013881641445341417,
-     "last": 0.014473743686572713,
+     "last": 0.01466038313641131,
      "peak": 0.013881641445341417,
      "qty": 461.59902321079625,
      "cost": 6.472476900739498
@@ -64764,61 +64764,68 @@
    39.83,
    30.87,
    18.06
+  ],
+  [
+   1796759945220,
+   88.85,
+   39.83,
+   30.87,
+   18.14
   ]
  ],
  "watch": [
   {
    "name": "JupUSD",
    "score": 77,
-   "mcap": 39120501.9571457,
-   "ageDays": 337.12422373842594,
+   "mcap": 39214817.6270216,
+   "ageDays": 337.1624215277778,
    "ok": false,
    "why": "ni site ni réseaux sociaux"
   },
   {
+   "name": "ZEC",
+   "score": 75,
+   "mcap": 80181071.9871887,
+   "ageDays": 213.72470162037038,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "TROLL",
+   "score": 75,
+   "mcap": 19967940.3001562,
+   "ageDays": 597.0615650462963,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
    "name": "SI",
    "score": 75,
-   "mcap": 15707671.9956984,
-   "ageDays": 78.13823994212963,
+   "mcap": 15145505.0882774,
+   "ageDays": 78.17643773148149,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "Ban",
    "score": 72,
-   "mcap": 46282114.8590235,
-   "ageDays": 221.79349457175925,
-   "ok": false,
-   "why": "ni site ni réseaux sociaux"
-  },
-  {
-   "name": "ZEC",
-   "score": 67,
-   "mcap": 79973104.8521614,
-   "ageDays": 213.6865038310185,
+   "mcap": 47430015.8455719,
+   "ageDays": 221.83169236111112,
    "ok": false,
    "why": "ni site ni réseaux sociaux"
   },
   {
    "name": "ANSEM",
    "score": 65,
-   "mcap": 21336733.0819576,
-   "ageDays": 174.91547373842593,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "CATE",
-   "score": 65,
-   "mcap": 19401691.1544035,
-   "ageDays": 135.10511494212963,
+   "mcap": 20881709.2026256,
+   "ageDays": 174.95367152777777,
    "ok": false,
    "why": "pas à un nouveau record"
   }
  ],
  "notes": [],
- "lastScan": 1796756644931,
- "lastRun": 1796759644475,
+ "lastScan": 1796759945220,
+ "lastRun": 1796759945220,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -101836,15 +101843,19 @@
    [
     1796759644475,
     65.63
+   ],
+   [
+    1796759945220,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "LIANG",
-    "mcap": 484041.705979983,
-    "ageDays": 5.782111979166666,
-    "ch1": -0.06981,
-    "ch24": 1.82477,
+    "mcap": 470249.011941029,
+    "ageDays": 5.785592824074074,
+    "ch1": -0.11172,
+    "ch24": 1.78541,
     "ok": false
    }
   ],
