@@ -63539,61 +63539,68 @@
    39.85,
    30.89,
    17.87
+  ],
+  [
+   1796708043864,
+   88.6,
+   39.85,
+   30.88,
+   17.87
   ]
  ],
  "watch": [
   {
-   "name": "JupUSD",
-   "score": 77,
-   "mcap": 39115059.7670811,
-   "ageDays": 336.523513287037,
-   "ok": false,
-   "why": "ni site ni réseaux sociaux"
-  },
-  {
    "name": "ZEC",
    "score": 75,
-   "mcap": 81376154.7796474,
-   "ageDays": 213.08579337962962,
+   "mcap": 81159791.5846376,
+   "ageDays": 213.12399148148148,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "CLAUDIA",
-   "score": 70,
-   "mcap": 11623019.930982,
-   "ageDays": 62.12122162037037,
+   "name": "ANSEM",
+   "score": 65,
+   "mcap": 21871671.1188343,
+   "ageDays": 174.3529613888889,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 18274022.2407933,
-   "ageDays": 134.50440449074074,
+   "mcap": 18230060.7438041,
+   "ageDays": 134.5426025925926,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "AVA",
-   "score": 65,
-   "mcap": 8043532.0382681,
-   "ageDays": 754.3995202314815,
+   "name": "USELESS",
+   "score": 62,
+   "mcap": 80731344.5185369,
+   "ageDays": 221.2297437962963,
    "ok": false,
-   "why": "pas à un nouveau record"
+   "why": "liquidité très faible"
   },
   {
    "name": "STONK",
    "score": 62,
-   "mcap": 39603721.8794481,
-   "ageDays": 117.74124476851851,
+   "mcap": 40404996.8140733,
+   "ageDays": 125.06656092592593,
    "ok": false,
    "why": "liquidité très faible"
+  },
+  {
+   "name": "arc",
+   "score": 62,
+   "mcap": 31326396.788626,
+   "ageDays": 221.23198916666666,
+   "ok": false,
+   "why": "bien plus de vendeurs que d’acheteurs"
   }
  ],
  "notes": [],
- "lastScan": 1796704743548,
- "lastRun": 1796707743906,
+ "lastScan": 1796708043864,
+ "lastRun": 1796708043864,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -99923,37 +99930,41 @@
    [
     1796707743906,
     65.63
+   ],
+   [
+    1796708043864,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "SATINU",
-    "mcap": 1762621.51815216,
-    "ageDays": 1.0287026157407408,
-    "ch1": -0.0708,
-    "ch24": 3.2660899999999997,
+    "mcap": 1836806.80617876,
+    "ageDays": 1.0321743518518518,
+    "ch1": -0.04325999999999999,
+    "ch24": 2.93905,
     "ok": false
    },
    {
     "name": "GRINDOOR",
-    "mcap": 471371.54477445,
-    "ageDays": 0.04347113425925926,
-    "ch1": -0.38391,
-    "ch24": 0.40871999999999997,
+    "mcap": 446246.502075754,
+    "ageDays": 0.04694287037037037,
+    "ch1": -0.49126,
+    "ch24": 0.33364,
     "ok": false
    },
    {
     "name": "BitJesus",
-    "mcap": 300996.713473906,
-    "ageDays": 0.18614474537037037,
-    "ch1": -0.34345,
-    "ch24": 3.17115,
+    "mcap": 346037.580963625,
+    "ageDays": 0.18961648148148147,
+    "ch1": -0.21617999999999998,
+    "ch24": 3.79532,
     "ok": false
    },
    {
     "name": "Animates",
     "mcap": 365732.959513148,
-    "ageDays": 0.04035770833333333,
+    "ageDays": 0.04382944444444444,
     "ch1": 9.332709999999999,
     "ch24": 9.332709999999999,
     "ok": false
