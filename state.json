@@ -25,7 +25,7 @@
      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
      "t": 1796721544011,
      "entry": 0.013881641445341417,
-     "last": 0.01296786377528157,
+     "last": 0.012933745251245967,
      "peak": 0.013881641445341417,
      "qty": 461.59902321079625,
      "cost": 6.472476900739498
@@ -63952,61 +63952,68 @@
    39.9,
    30.93,
    17.45
+  ],
+  [
+   1796724845207,
+   88.25,
+   39.9,
+   30.92,
+   17.43
   ]
  ],
  "watch": [
   {
    "name": "CLAUDIA",
    "score": 80,
-   "mcap": 13121862.4011529,
-   "ageDays": 62.315671423611114,
-   "ok": true,
-   "why": "tous les critères remplis"
-  },
-  {
-   "name": "BOME",
-   "score": 70,
-   "mcap": 30818631.8862198,
-   "ageDays": 221.38562512731482,
+   "mcap": 12226597.0486547,
+   "ageDays": 62.35387971064815,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "ZEC",
-   "score": 67,
-   "mcap": 80444357.7111782,
-   "ageDays": 213.28024318287038,
+   "score": 75,
+   "mcap": 80216586.9442724,
+   "ageDays": 213.31845146990742,
    "ok": false,
-   "why": "ni site ni réseaux sociaux"
+   "why": "pas à un nouveau record"
   },
   {
-   "name": "TROLL",
+   "name": "BOME",
+   "score": 70,
+   "mcap": 31292817.6325788,
+   "ageDays": 221.42383341435186,
+   "ok": false,
+   "why": "pas à un nouveau record"
+  },
+  {
+   "name": "HYPE",
+   "score": 67,
+   "mcap": 51762453.4766593,
+   "ageDays": 221.42642600694444,
+   "ok": false,
+   "why": "liquidité très faible"
+  },
+  {
+   "name": "ANSEM",
    "score": 65,
-   "mcap": 19804930.0471916,
-   "ageDays": 596.6171066087963,
+   "mcap": 21493708.9499671,
+   "ageDays": 174.5474213773148,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 18222323.6188547,
-   "ageDays": 134.69885429398147,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
-   "name": "AVA",
-   "score": 65,
-   "mcap": 8276662.90938436,
-   "ageDays": 754.5939700347222,
+   "mcap": 18310685.3076914,
+   "ageDays": 134.7370625810185,
    "ok": false,
    "why": "pas à un nouveau record"
   }
  ],
  "notes": [],
- "lastScan": 1796721544011,
- "lastRun": 1796724545954,
+ "lastScan": 1796724845207,
+ "lastRun": 1796724845207,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -100560,39 +100567,43 @@
    [
     1796724545954,
     65.63
+   ],
+   [
+    1796724845207,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "SATINU",
-    "mcap": 710492.575825174,
-    "ageDays": 1.223170763888889,
-    "ch1": 0.09817999999999999,
-    "ch24": 0.31948,
+    "mcap": 658147.191919936,
+    "ageDays": 1.2266343402777777,
+    "ch1": 0.06162,
+    "ch24": 0.26847,
     "ok": false
    },
    {
     "name": "GRINDOOR",
-    "mcap": 413796.435760988,
-    "ageDays": 0.23793928240740742,
-    "ch1": -0.15112,
-    "ch24": 0.23666,
+    "mcap": 455499.235084674,
+    "ageDays": 0.2414028587962963,
+    "ch1": -0.09393000000000001,
+    "ch24": 0.36129,
     "ok": false
    },
    {
     "name": "Flokimas",
-    "mcap": 770526.432253037,
-    "ageDays": 0.3296985416666667,
-    "ch1": 0.14848,
-    "ch24": 5.94677,
+    "mcap": 734560.704120965,
+    "ageDays": 0.33316211805555557,
+    "ch1": 0.10937,
+    "ch24": 5.62251,
     "ok": true
    },
    {
     "name": "FUNNY",
-    "mcap": 318233.924094913,
-    "ageDays": 6.811654560185185,
-    "ch1": 0.02841,
-    "ch24": 0.15161,
+    "mcap": 313845.867127494,
+    "ageDays": 6.815118136574074,
+    "ch1": 0.01352,
+    "ch24": 0.1472,
     "ok": true
    }
   ],
