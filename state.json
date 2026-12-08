@@ -25,7 +25,7 @@
      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
      "t": 1796721544011,
      "entry": 0.013881641445341417,
-     "last": 0.012860111377141886,
+     "last": 0.012705894826719284,
      "peak": 0.013881641445341417,
      "qty": 461.59902321079625,
      "cost": 6.472476900739498
@@ -64442,61 +64442,68 @@
    39.83,
    30.87,
    17.37
+  ],
+  [
+   1796746143920,
+   88,
+   39.83,
+   30.87,
+   17.3
   ]
  ],
  "watch": [
   {
+   "name": "JupUSD",
+   "score": 77,
+   "mcap": 39159785.4209572,
+   "ageDays": 337.00268425925924,
+   "ok": false,
+   "why": "ni site ni réseaux sociaux"
+  },
+  {
    "name": "ZEC",
    "score": 75,
-   "mcap": 77735105.5984045,
-   "ageDays": 213.52329998842592,
+   "mcap": 77988930.7525312,
+   "ageDays": 213.56496435185184,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "SPCXx",
    "score": 72,
-   "mcap": 74993621.9000422,
-   "ageDays": 76.88066109953704,
+   "mcap": 75520630.407021,
+   "ageDays": 76.92232546296296,
    "ok": false,
    "why": "liquidité très faible"
   },
   {
-   "name": "CLAUDIA",
-   "score": 70,
-   "mcap": 12046342.3502477,
-   "ageDays": 62.55872822916667,
-   "ok": false,
-   "why": "pas à un nouveau record"
-  },
-  {
    "name": "ANSEM",
    "score": 65,
-   "mcap": 19337728.1071062,
-   "ageDays": 174.75226989583334,
+   "mcap": 20004924.5141571,
+   "ageDays": 174.79393425925926,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
    "name": "CATE",
    "score": 65,
-   "mcap": 18719188.3159736,
-   "ageDays": 134.94191109953704,
+   "mcap": 18557606.4686714,
+   "ageDays": 134.98357546296296,
    "ok": false,
    "why": "pas à un nouveau record"
   },
   {
-   "name": "AVA",
-   "score": 65,
-   "mcap": 7979168.52114554,
-   "ageDays": 754.8370268402778,
+   "name": "Ban",
+   "score": 64,
+   "mcap": 49431212.0555763,
+   "ageDays": 221.67195509259258,
    "ok": false,
-   "why": "pas à un nouveau record"
+   "why": "ni site ni réseaux sociaux"
   }
  ],
  "notes": [],
- "lastScan": 1796742544119,
- "lastRun": 1796745843670,
+ "lastScan": 1796746143920,
+ "lastRun": 1796746143920,
  "casino": {
   "start": 1791871130814,
   "cash": 65.63241193926822,
@@ -101330,31 +101337,35 @@
    [
     1796745843670,
     65.63
+   ],
+   [
+    1796746143920,
+    65.63
    ]
   ],
   "watch": [
    {
     "name": "GTA 7 VII",
     "mcap": 723141.9546319,
-    "ageDays": 0.4206443287037037,
+    "ageDays": 0.42411944444444444,
     "ch1": 0.48479999999999995,
     "ch24": 16.03501,
     "ok": false
    },
    {
     "name": "SATINU",
-    "mcap": 328960.162560218,
-    "ageDays": 1.4696721064814815,
-    "ch1": 0.017150000000000002,
-    "ch24": -0.7654900000000001,
+    "mcap": 323749.041317275,
+    "ageDays": 1.4731472222222222,
+    "ch1": 0.02141,
+    "ch24": -0.81951,
     "ok": false
    },
    {
     "name": "LIANG",
-    "mcap": 574309.199145797,
-    "ageDays": 5.6223804398148145,
-    "ch1": 0.3267,
-    "ch24": 4.61401,
+    "mcap": 700611.974090972,
+    "ageDays": 5.625855555555556,
+    "ch1": 0.7603,
+    "ch24": 5.98791,
     "ok": true
    }
   ],
